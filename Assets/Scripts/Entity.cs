@@ -9,6 +9,7 @@ public class Entity : MonoBehaviour
     protected Collider2D col;
     protected SpriteRenderer sr;
 
+
     [Header("Health")]
     [SerializeField] private int maxHealth = 1;
     [SerializeField] private int currentHealth;

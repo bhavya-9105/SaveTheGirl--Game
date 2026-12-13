@@ -7,7 +7,7 @@ public class ObjectToProtect : Entity
     {
         base.Awake();
 
-        player = FindFirstObjectByType<Player>().transform;
+        player = FindAnyObjectByType<Player>().transform;
     }
     protected override void Update()
     {
