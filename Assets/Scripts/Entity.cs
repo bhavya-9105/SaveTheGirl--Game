@@ -142,7 +142,7 @@ public class Entity : MonoBehaviour
             Flip();
     }
 
-    protected virtual void Flip()
+    public void Flip()
     {
         transform.Rotate(0, 180, 0);
         facingRight = !facingRight;
