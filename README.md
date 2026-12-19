@@ -43,3 +43,5 @@ A fast-paced 2D action RPG built in Unity and C# where you play as a ninja warri
 1. Clone this repository:
    ```bash
    git clone [https://github.com/bhavya-9105/SaveTheGirl--Game.git](https://github.com/bhavya-9105/SaveTheGirl--Game.git)
+2. Open the folder in Unity Hub using Unity 6 (2D).
+3. Open the main scene under Assets/Scenes/ and press Play.
