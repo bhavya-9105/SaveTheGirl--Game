@@ -42,5 +42,5 @@ A fast-paced 2D action RPG built in Unity and C# where you play as a ninja warri
 2. Open the folder in Unity Hub using Unity 6 (2D).
 3. Open the main scene under Assets/Scenes/ and press Play.
 
-##Credits & Acknowledgments
+## Credits & Acknowledgments
 * **Built as an end-to-end 2D RPG project following AlexDev's Unity 2D RPG tutorial series.**
