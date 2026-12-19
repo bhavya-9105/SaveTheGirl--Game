@@ -1,7 +1,3 @@
-# Udemy Course-RPG New
-Here in this Game I have built a simple RPG game on reference with Alex Dev's Learn Unity 2D Game by making an actual game course which is 6 hour long video which covers all the modules of the Game Development using Unity 2D. So by watching the video and learning simultaneously along with the course. 
-
-
 # SaveTheGirl!
 
 A fast-paced 2D action RPG built in Unity and C# where you play as a ninja warrior defending a target against relentless waves of skeletons spawning from dual flank points.
@@ -45,3 +41,6 @@ A fast-paced 2D action RPG built in Unity and C# where you play as a ninja warri
    git clone [https://github.com/bhavya-9105/SaveTheGirl--Game.git](https://github.com/bhavya-9105/SaveTheGirl--Game.git)
 2. Open the folder in Unity Hub using Unity 6 (2D).
 3. Open the main scene under Assets/Scenes/ and press Play.
+
+##Credits & Acknowledgments
+* **Built as an end-to-end 2D RPG project following AlexDev's Unity 2D RPG tutorial series.**
